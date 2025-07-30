@@ -1,0 +1,68 @@
+.about-container {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 20px;
+}
+
+.about-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.about-section h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 40px;
+}
+
+.about-section h3 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.features-list,
+.benefits-list {
+    list-style: none;
+    padding: 0;
+}
+
+.features-list li,
+.benefits-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    color: #666;
+}
+
+.features-list li:last-child,
+.benefits-list li:last-child {
+    border-bottom: none;
+}
+
+.features-list li:before,
+.benefits-list li:before {
+    content: "•";
+    color: #3498db;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        margin: 60px 15px;
+    }
+    
+    .about-section {
+        padding: 20px;
+    }
+}
